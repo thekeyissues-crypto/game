@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>מחשבון שטח אינטראקטיבי</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>חוקר השטחים - כיתה י'</h1>
+        
+        <div class="controls">
+            <label>בחר צורה:</label>
+            <select id="shapeSelect" onchange="updateShape()">
+                <option value="rectangle">מלבן</option>
+                <option value="triangle">משולש</option>
+                <option value="circle">עיגול</option>
+            </select>
+
+            <div id="inputs">
+                <div class="input-group">
+                    <label id="label1">רוחב:</label>
+                    <input type="range" id="val1" min="10" max="200" value="100" oninput="draw()">
+                    <span id="display1">100</span>
+                </div>
+                <div class="input-group" id="group2">
+                    <label id="label2">גובה:</label>
+                    <input type="range" id="val2" min="10" max="200" value="100" oninput="draw()">
+                    <span id="display2">100</span>
+                </div>
+            </div>
+        </div>
+
+        <canvas id="canvas" width="400" height="300"></canvas>
+
+        <div class="result">
+            <h3>נוסחה: <span id="formulaText">S = a × b</span></h3>
+            <h2>שטח כולל: <span id="areaResult">10000</span> יח"ר</h2>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
